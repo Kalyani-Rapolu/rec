@@ -1,0 +1,23 @@
+[
+  {
+    "cuisine": "Southern Recipes",
+    "title": "Sweet Potato Pie",
+    "rating": 4.8,
+    "prep_time": 15,
+    "cook_time": 100,
+    "total_time": 115,
+    "description": "Shared from a Southern recipe, this homemade sweet potato pie is easy to make...",
+    "nutrients": {
+      "calories": "389",
+      "carbohydrateContent": "48",
+      "cholesterolContent": "78",
+      "fiberContent": "3",
+      "proteinContent": "5",
+      "saturatedFatContent": "10",
+      "sodiumContent": "254",
+      "sugarContent": "28",
+      "fatContent": "21"
+    },
+    "serves": "8 servings"
+  }
+]
